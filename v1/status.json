@@ -1,0 +1,1514 @@
+{
+ "generated_at": "2027-01-02T09:08:32-08:00",
+ "last_run": {
+  "started_at": "2027-01-02T09:08:32-08:00",
+  "finished_at": "2027-01-02T09:18:05-08:00",
+  "ok": true,
+  "stats": {
+   "pages": 14,
+   "pdfs_downloaded": 0,
+   "new_documents": 0,
+   "new_banners": 0,
+   "read": 0,
+   "read_failed": 0
+  },
+  "errors": [
+   "clairemont-pool: https://www.sandiego.gov/sites/default/files/2024-04/clairemontpoolprogram.pdf: curl failed: curl: (28) Operation timed out after 246545 milliseconds with 0 bytes received",
+   "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 145082 milliseconds with 0 bytes received",
+   "standley-aquatic-center: https://www.sandiego.gov/pools/standley-aquatic-center: curl failed: curl: (28) Connection timed out after 143320 milliseconds"
+  ]
+ },
+ "last_successful_run": "2027-01-02T09:08:32-08:00",
+ "documents": {
+  "ok": 34,
+  "wrong_pool": 1
+ },
+ "needs_attention": [],
+ "activity": {
+  "days": 14,
+  "claude": {
+   "runs": 84,
+   "runs_using_claude": 3,
+   "reads": 5,
+   "seconds": 76.9,
+   "input_tokens": 52761,
+   "output_tokens": 6230
+  },
+  "claude_all_time": {
+   "runs": 387,
+   "runs_using_claude": 18,
+   "reads": 47,
+   "seconds": 714.4,
+   "input_tokens": 502538,
+   "output_tokens": 56054
+  },
+  "runs": [
+   {
+    "started_at": "2027-01-02T09:08:32-08:00",
+    "finished_at": "2027-01-02T09:18:05-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "clairemont-pool: https://www.sandiego.gov/sites/default/files/2024-04/clairemontpoolprogram.pdf: curl failed: curl: (28) Operation timed out after 246545 milliseconds with 0 bytes received",
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 145082 milliseconds with 0 bytes received",
+     "standley-aquatic-center: https://www.sandiego.gov/pools/standley-aquatic-center: curl failed: curl: (28) Connection timed out after 143320 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2027-01-02T06:07:30-08:00",
+    "finished_at": "2027-01-02T07:03:37-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "kearny-mesa-pool: https://www.sandiego.gov/pools/kearny-mesa-pool: curl failed: curl: (28) Connection timed out after 135975 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2027-01-01T21:00:05-08:00",
+    "finished_at": "2027-01-01T21:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2027-01-01T18:00:05-08:00",
+    "finished_at": "2027-01-01T18:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2027-01-01T15:00:01-08:00",
+    "finished_at": "2027-01-01T15:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2027-01-01T12:00:05-08:00",
+    "finished_at": "2027-01-01T12:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2027-01-01T09:00:02-08:00",
+    "finished_at": "2027-01-01T09:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2027-01-01T06:00:03-08:00",
+    "finished_at": "2027-01-01T06:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-31T21:00:04-08:00",
+    "finished_at": "2026-12-31T21:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-31T18:00:05-08:00",
+    "finished_at": "2026-12-31T18:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-31T15:00:05-08:00",
+    "finished_at": "2026-12-31T15:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-31T12:00:03-08:00",
+    "finished_at": "2026-12-31T12:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-31T09:00:03-08:00",
+    "finished_at": "2026-12-31T09:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-31T06:00:04-08:00",
+    "finished_at": "2026-12-31T06:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-30T21:00:05-08:00",
+    "finished_at": "2026-12-30T21:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-30T18:00:05-08:00",
+    "finished_at": "2026-12-30T18:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-30T15:00:04-08:00",
+    "finished_at": "2026-12-30T15:00:48-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [
+     {
+      "pool": "Vista Terrace Pool",
+      "kind": "banner_removed",
+      "label": "Closed for annual maintenance Oct 5 \u2013 Jan 3",
+      "differences": null
+     }
+    ],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-30T12:00:05-08:00",
+    "finished_at": "2026-12-30T12:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-30T09:00:03-08:00",
+    "finished_at": "2026-12-30T09:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-30T06:00:03-08:00",
+    "finished_at": "2026-12-30T06:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-29T21:00:03-08:00",
+    "finished_at": "2026-12-29T21:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-29T18:00:05-08:00",
+    "finished_at": "2026-12-29T18:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-29T15:00:04-08:00",
+    "finished_at": "2026-12-29T15:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-29T12:00:05-08:00",
+    "finished_at": "2026-12-29T12:01:16-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 2,
+     "new_documents": 2,
+     "new_banners": 0,
+     "read": 2,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [
+     {
+      "pool": "Colina del Sol Pool",
+      "kind": "pdf_added",
+      "label": "Special Event",
+      "differences": [
+       "lap swim hours",
+       "start date",
+       "closed days",
+       "holiday closures"
+      ]
+     },
+     {
+      "pool": "Vista Terrace Pool",
+      "kind": "pdf_replaced",
+      "label": "Program Guide",
+      "differences": [
+       "lap swim hours",
+       "start date",
+       "closed days",
+       "closures",
+       "holiday closures"
+      ]
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Vista Terrace Pool",
+      "what": "Program Guide",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 16.9,
+      "input_tokens": 14717,
+      "output_tokens": 1373,
+      "problems": []
+     },
+     {
+      "pool": "Colina del Sol Pool",
+      "what": "Special Event",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 12.0,
+      "input_tokens": 11009,
+      "output_tokens": 787,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-29T09:00:04-08:00",
+    "finished_at": "2026-12-29T09:01:24-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 2,
+     "new_documents": 2,
+     "new_banners": 0,
+     "read": 2,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [
+     {
+      "pool": "Allied Gardens Pool",
+      "kind": "pdf_replaced",
+      "label": "Program Guide",
+      "differences": [
+       "lap swim hours",
+       "start date",
+       "closures",
+       "holiday closures"
+      ]
+     },
+     {
+      "pool": "Bud Kearns Memorial Pool",
+      "kind": "pdf_replaced",
+      "label": "Program Guide",
+      "differences": [
+       "lap swim hours",
+       "special hours",
+       "start date",
+       "closed days",
+       "closures",
+       "holiday closures"
+      ]
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Bud Kearns Memorial Pool",
+      "what": "Program Guide",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 22.4,
+      "input_tokens": 12507,
+      "output_tokens": 2082,
+      "problems": []
+     },
+     {
+      "pool": "Allied Gardens Pool",
+      "what": "Program Guide",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 17.4,
+      "input_tokens": 12344,
+      "output_tokens": 1529,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-29T06:00:05-08:00",
+    "finished_at": "2026-12-29T06:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-28T21:00:05-08:00",
+    "finished_at": "2026-12-28T21:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-28T18:00:04-08:00",
+    "finished_at": "2026-12-28T18:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-28T15:00:01-08:00",
+    "finished_at": "2026-12-28T15:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-28T12:00:04-08:00",
+    "finished_at": "2026-12-28T12:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-28T09:00:03-08:00",
+    "finished_at": "2026-12-28T09:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-28T06:00:05-08:00",
+    "finished_at": "2026-12-28T06:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-27T21:00:05-08:00",
+    "finished_at": "2026-12-27T21:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-27T18:00:05-08:00",
+    "finished_at": "2026-12-27T18:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-27T15:00:05-08:00",
+    "finished_at": "2026-12-27T15:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-27T12:00:05-08:00",
+    "finished_at": "2026-12-27T12:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-27T09:00:05-08:00",
+    "finished_at": "2026-12-27T09:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-27T06:00:05-08:00",
+    "finished_at": "2026-12-27T06:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-26T21:00:05-08:00",
+    "finished_at": "2026-12-26T21:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-26T18:00:05-08:00",
+    "finished_at": "2026-12-26T18:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-26T15:00:06-08:00",
+    "finished_at": "2026-12-26T15:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-26T12:00:01-08:00",
+    "finished_at": "2026-12-26T12:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-26T09:00:03-08:00",
+    "finished_at": "2026-12-26T09:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-26T06:00:05-08:00",
+    "finished_at": "2026-12-26T06:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-25T21:00:04-08:00",
+    "finished_at": "2026-12-25T21:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-25T18:00:05-08:00",
+    "finished_at": "2026-12-25T18:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-25T15:00:05-08:00",
+    "finished_at": "2026-12-25T15:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-25T12:00:04-08:00",
+    "finished_at": "2026-12-25T12:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-25T09:00:05-08:00",
+    "finished_at": "2026-12-25T09:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-25T06:00:06-08:00",
+    "finished_at": "2026-12-25T06:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-24T21:00:05-08:00",
+    "finished_at": "2026-12-24T21:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-24T18:00:05-08:00",
+    "finished_at": "2026-12-24T18:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-24T15:00:06-08:00",
+    "finished_at": "2026-12-24T15:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-24T12:00:05-08:00",
+    "finished_at": "2026-12-24T12:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-24T09:00:03-08:00",
+    "finished_at": "2026-12-24T09:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-24T06:00:05-08:00",
+    "finished_at": "2026-12-24T06:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-23T21:00:05-08:00",
+    "finished_at": "2026-12-23T21:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-23T18:00:05-08:00",
+    "finished_at": "2026-12-23T18:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-23T15:00:06-08:00",
+    "finished_at": "2026-12-23T15:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-23T12:00:05-08:00",
+    "finished_at": "2026-12-23T12:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-23T09:00:05-08:00",
+    "finished_at": "2026-12-23T09:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-23T06:00:05-08:00",
+    "finished_at": "2026-12-23T06:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-22T21:00:05-08:00",
+    "finished_at": "2026-12-22T21:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-22T18:00:05-08:00",
+    "finished_at": "2026-12-22T18:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-22T15:00:00-08:00",
+    "finished_at": "2026-12-22T15:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-22T12:00:06-08:00",
+    "finished_at": "2026-12-22T12:00:47-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-22T09:00:05-08:00",
+    "finished_at": "2026-12-22T09:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-22T06:00:05-08:00",
+    "finished_at": "2026-12-22T06:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-21T21:00:05-08:00",
+    "finished_at": "2026-12-21T21:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-21T18:00:03-08:00",
+    "finished_at": "2026-12-21T18:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-21T15:00:03-08:00",
+    "finished_at": "2026-12-21T15:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-21T12:00:06-08:00",
+    "finished_at": "2026-12-21T12:00:55-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 1,
+     "read": 1,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [
+     {
+      "pool": "Ned Baumer Aquatic Center",
+      "kind": "banner_added",
+      "label": "Closed for annual maintenance from Dec 12, 2026 until Summer 2027 (call the pool office for updates)",
+      "differences": null
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Ned Baumer Aquatic Center",
+      "what": "closure notice",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 8.2,
+      "input_tokens": 2184,
+      "output_tokens": 459,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-21T09:00:05-08:00",
+    "finished_at": "2026-12-21T09:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-21T06:00:05-08:00",
+    "finished_at": "2026-12-21T06:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-20T21:00:06-08:00",
+    "finished_at": "2026-12-20T21:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-20T18:00:06-08:00",
+    "finished_at": "2026-12-20T18:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-20T15:00:05-08:00",
+    "finished_at": "2026-12-20T15:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-20T12:00:05-08:00",
+    "finished_at": "2026-12-20T12:00:46-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-20T09:00:05-08:00",
+    "finished_at": "2026-12-20T09:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-20T06:00:03-08:00",
+    "finished_at": "2026-12-20T06:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-19T21:00:05-08:00",
+    "finished_at": "2026-12-19T21:00:46-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-19T18:00:05-08:00",
+    "finished_at": "2026-12-19T18:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-19T15:00:04-08:00",
+    "finished_at": "2026-12-19T15:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-19T12:00:00-08:00",
+    "finished_at": "2026-12-19T12:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   }
+  ]
+ }
+}
