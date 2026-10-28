@@ -1,0 +1,1616 @@
+{
+ "generated_at": "2026-12-11T21:03:40-08:00",
+ "last_run": {
+  "started_at": "2026-12-11T21:03:40-08:00",
+  "finished_at": "2026-12-11T21:37:00-08:00",
+  "ok": true,
+  "stats": {
+   "pages": 14,
+   "pdfs_downloaded": 0,
+   "new_documents": 0,
+   "new_banners": 0,
+   "read": 0,
+   "read_failed": 0
+  },
+  "errors": [
+   "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Operation timed out after 948365 milliseconds with 26522 out of 144372 bytes received",
+   "memorial-pool: https://www.sandiego.gov/pools/memorial-pool: curl failed: curl: (28) Operation timed out after 990960 milliseconds with 0 bytes received"
+  ]
+ },
+ "last_successful_run": "2026-12-11T21:03:40-08:00",
+ "documents": {
+  "ok": 30,
+  "wrong_pool": 1
+ },
+ "needs_attention": [],
+ "activity": {
+  "days": 14,
+  "claude": {
+   "runs": 84,
+   "runs_using_claude": 5,
+   "reads": 5,
+   "seconds": 85.1,
+   "input_tokens": 54956,
+   "output_tokens": 5371
+  },
+  "claude_all_time": {
+   "runs": 259,
+   "runs_using_claude": 15,
+   "reads": 42,
+   "seconds": 637.5,
+   "input_tokens": 449777,
+   "output_tokens": 49824
+  },
+  "runs": [
+   {
+    "started_at": "2026-12-11T21:03:40-08:00",
+    "finished_at": "2026-12-11T21:37:00-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Operation timed out after 948365 milliseconds with 26522 out of 144372 bytes received",
+     "memorial-pool: https://www.sandiego.gov/pools/memorial-pool: curl failed: curl: (28) Operation timed out after 990960 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-11T18:00:40-08:00",
+    "finished_at": "2026-12-11T19:34:58-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 13,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/sites/default/files/2024-04/budkearnspoolprogram.pdf: curl failed: curl: (28) Operation timed out after 907189 milliseconds with 0 bytes received",
+     "carmel-valley-pool: https://www.sandiego.gov/sites/default/files/2026-08/carmelvalleypoolprogram.pdf: curl failed: curl: (28) Operation timed out after 939421 milliseconds with 0 bytes received",
+     "clairemont-pool: https://www.sandiego.gov/pools/clairemont-pool: curl failed: curl: (28) Operation timed out after 1035481 milliseconds with 0 bytes received",
+     "kearny-mesa-pool: https://www.sandiego.gov/pools/kearny-mesa-pool: curl failed: curl: (28) Operation timed out after 760500 milliseconds with 0 bytes received",
+     "swanson-memorial-pool: https://www.sandiego.gov/pools/swanson-memorial-pool: curl failed: curl: (28) Connection timed out after 940259 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-11T15:15:31-08:00",
+    "finished_at": "2026-12-11T16:49:32-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/sites/default/files/2026-12/comm_sandbag-flyer-winter-wonderland_v02_web.pdf: curl failed: curl: (28) Operation timed out after 996068 milliseconds with 0 bytes received",
+     "mira-mesa-aquatic-complex: https://www.sandiego.gov/sites/default/files/2026-09/mmacprogramguide.pdf: curl failed: curl: (28) Connection timed out after 1059449 milliseconds",
+     "standley-aquatic-center: https://www.sandiego.gov/pools/standley-aquatic-center: curl failed: curl: (28) Operation timed out after 932441 milliseconds with 0 bytes received",
+     "vista-terrace-pool: https://www.sandiego.gov/pools/vista-terrace-pool: curl failed: curl: (28) Operation timed out after 1017154 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-11T12:11:26-08:00",
+    "finished_at": "2026-12-11T12:56:23-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 13,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Connection timed out after 924053 milliseconds",
+     "kearny-mesa-pool: https://www.sandiego.gov/pools/kearny-mesa-pool: curl failed: curl: (28) Operation timed out after 1014868 milliseconds with 0 bytes received",
+     "swanson-memorial-pool: https://www.sandiego.gov/pools/swanson-memorial-pool: curl failed: curl: (28) Connection timed out after 560680 milliseconds"
+    ],
+    "changes": [
+     {
+      "pool": "Dr. Martin Luther King, Jr. Pool",
+      "kind": "banner_removed",
+      "label": "Temporarily closed for emergency maintenance, no reopening date given",
+      "differences": null
+     }
+    ],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-11T09:12:54-08:00",
+    "finished_at": "2026-12-11T09:27:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "allied-gardens-pool: https://www.sandiego.gov/sites/default/files/2024-04/alliedgardenspoolprogram.pdf: curl failed: curl: (28) Operation timed out after 747538 milliseconds with 0 bytes received",
+     "swanson-memorial-pool: https://www.sandiego.gov/pools/swanson-memorial-pool: curl failed: curl: (28) Operation timed out after 101924 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-11T06:07:07-08:00",
+    "finished_at": "2026-12-11T06:44:34-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "carmel-valley-pool: https://www.sandiego.gov/pools/carmel-valley-pool: curl failed: curl: (28) Operation timed out after 977610 milliseconds with 65536 out of 143572 bytes received",
+     "standley-aquatic-center: https://www.sandiego.gov/sites/default/files/2024-04/standleypoolprogram.pdf: curl failed: curl: (28) Connection timed out after 296836 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-10T21:09:16-08:00",
+    "finished_at": "2026-12-10T21:09:16-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-10T18:12:00-08:00",
+    "finished_at": "2026-12-10T18:12:00-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-10T15:08:45-08:00",
+    "finished_at": "2026-12-10T15:08:45-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-10T12:04:40-08:00",
+    "finished_at": "2026-12-10T12:04:40-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-10T09:00:43-08:00",
+    "finished_at": "2026-12-10T09:00:43-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-10T06:04:55-08:00",
+    "finished_at": "2026-12-10T07:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 105669 milliseconds with 124808 out of 148711 bytes received",
+     "vista-terrace-pool: https://www.sandiego.gov/pools/vista-terrace-pool: curl failed: curl: (28) Resolving timed out after 1032661 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-09T21:05:03-08:00",
+    "finished_at": "2026-12-09T21:38:19-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/sites/default/files/2024-04/budkearnspoolprogram.pdf: curl failed: curl: (28) Connection timed out after 971810 milliseconds",
+     "mira-mesa-aquatic-complex: https://www.sandiego.gov/sites/default/files/2026-09/mmacprogramguide.pdf: curl failed: curl: (28) Connection timed out after 981539 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-09T18:03:25-08:00",
+    "finished_at": "2026-12-09T18:26:16-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "city-heights-swim-center: https://www.sandiego.gov/sites/default/files/2024-04/cityheightspoolprogram.pdf: curl failed: curl: (28) Operation timed out after 905088 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-09T15:07:23-08:00",
+    "finished_at": "2026-12-09T15:09:22-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-09T12:03:51-08:00",
+    "finished_at": "2026-12-09T12:37:10-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Operation timed out after 919144 milliseconds with 0 bytes received",
+     "city-heights-swim-center: https://www.sandiego.gov/pools/city-heights-swim-center: curl failed: curl: (28) Connection timed out after 933849 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-09T09:15:10-08:00",
+    "finished_at": "2026-12-09T09:23:09-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "city-heights-swim-center: https://www.sandiego.gov/sites/default/files/2024-04/cityheightspoolprogram.pdf: curl failed: curl: (28) Operation timed out after 111944 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-09T06:02:26-08:00",
+    "finished_at": "2026-12-09T06:38:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Operation timed out after 1004845 milliseconds with 0 out of 144565 bytes received",
+     "ned-baumer-aquatic-center: https://www.sandiego.gov/pools/ned-baumer-aquatic-center: curl failed: curl: (28) Connection timed out after 360421 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-08T21:02:09-08:00",
+    "finished_at": "2026-12-08T21:07:35-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "colina-del-sol-pool: https://www.sandiego.gov/pools/colina-del-sol-pool: curl failed: curl: (28) Operation timed out after 67928 milliseconds with 0 out of 149044 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-08T18:00:04-08:00",
+    "finished_at": "2026-12-08T18:28:59-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 13,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 1,
+     "read": 1,
+     "read_failed": 0
+    },
+    "errors": [
+     "allied-gardens-pool: https://www.sandiego.gov/pools/allied-gardens-pool: curl failed: curl: (28) Connection timed out after 340902 milliseconds",
+     "carmel-valley-pool: https://www.sandiego.gov/pools/carmel-valley-pool: curl failed: curl: (28) Operation timed out after 404203 milliseconds with 0 bytes received",
+     "mira-mesa-aquatic-complex: https://www.sandiego.gov/pools/mira-mesa-aquatic-complex: curl failed: curl: (28) Operation timed out after 77002 milliseconds with 0 bytes received"
+    ],
+    "changes": [
+     {
+      "pool": "Dr. Martin Luther King, Jr. Pool",
+      "kind": "banner_added",
+      "label": "Temporarily closed for emergency maintenance, no reopening date given",
+      "differences": null
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Dr. Martin Luther King, Jr. Pool",
+      "what": "closure notice",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 18.2,
+      "input_tokens": 4246,
+      "output_tokens": 388,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-08T15:01:09-08:00",
+    "finished_at": "2026-12-08T15:19:09-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 1009109 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-08T12:03:34-08:00",
+    "finished_at": "2026-12-08T12:06:16-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-08T09:02:08-08:00",
+    "finished_at": "2026-12-08T09:04:37-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "city-heights-swim-center: https://www.sandiego.gov/pools/city-heights-swim-center: curl failed: curl: (28) Operation timed out after 87159 milliseconds with 16375 out of 144687 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-08T06:05:40-08:00",
+    "finished_at": "2026-12-08T07:20:05-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Operation timed out after 962063 milliseconds with 0 bytes received",
+     "city-heights-swim-center: https://www.sandiego.gov/sites/default/files/2024-04/cityheightspoolprogram.pdf: curl failed: curl: (28) Connection timed out after 979686 milliseconds",
+     "colina-del-sol-pool: https://www.sandiego.gov/sites/default/files/2024-04/colinadelsolpoolprogram.pdf: curl failed: curl: (28) Operation timed out after 396401 milliseconds with 0 bytes received",
+     "mira-mesa-aquatic-complex: https://www.sandiego.gov/pools/mira-mesa-aquatic-complex: curl failed: curl: (28) Connection timed out after 1045754 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-07T21:00:04-08:00",
+    "finished_at": "2026-12-07T21:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-07T18:09:16-08:00",
+    "finished_at": "2026-12-07T18:09:17-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-07T15:09:53-08:00",
+    "finished_at": "2026-12-07T15:09:54-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-07T12:03:54-08:00",
+    "finished_at": "2026-12-07T12:03:54-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-07T09:05:04-08:00",
+    "finished_at": "2026-12-07T09:05:04-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [
+     {
+      "pool": "Carmel Mountain Community Pool",
+      "kind": "banner_removed",
+      "label": "Closed for annual maintenance Sep 7 \u2013 Dec 6",
+      "differences": null
+     }
+    ],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-07T06:01:30-08:00",
+    "finished_at": "2026-12-07T06:20:12-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Connection timed out after 769775 milliseconds",
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/sites/default/files/2026-08/mlkpoolprogram.pdf: curl failed: curl: (28) Operation timed out after 228690 milliseconds with 0 bytes received",
+     "vista-terrace-pool: https://www.sandiego.gov/pools/vista-terrace-pool: curl failed: curl: (28) Operation timed out after 85288 milliseconds with 49125 out of 143977 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-06T21:00:01-08:00",
+    "finished_at": "2026-12-06T21:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-06T18:00:02-08:00",
+    "finished_at": "2026-12-06T18:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-06T15:00:01-08:00",
+    "finished_at": "2026-12-06T15:01:02-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 1,
+     "new_documents": 1,
+     "new_banners": 0,
+     "read": 1,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [
+     {
+      "pool": "Carmel Valley Pool",
+      "kind": "pdf_replaced",
+      "label": "Fall Program Guide",
+      "differences": []
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Carmel Valley Pool",
+      "what": "Fall Program Guide",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 21.1,
+      "input_tokens": 15093,
+      "output_tokens": 1713,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-06T12:00:05-08:00",
+    "finished_at": "2026-12-06T12:00:59-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 1,
+     "new_documents": 1,
+     "new_banners": 0,
+     "read": 1,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [
+     {
+      "pool": "Carmel Mountain Community Pool",
+      "kind": "pdf_added",
+      "label": "Fall Program Guide",
+      "differences": null
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Carmel Mountain Community Pool",
+      "what": "Fall Program Guide",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 16.2,
+      "input_tokens": 12246,
+      "output_tokens": 1222,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-06T09:00:02-08:00",
+    "finished_at": "2026-12-06T09:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-06T06:00:03-08:00",
+    "finished_at": "2026-12-06T06:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-05T21:00:05-08:00",
+    "finished_at": "2026-12-05T21:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-05T18:00:05-08:00",
+    "finished_at": "2026-12-05T18:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-05T15:00:06-08:00",
+    "finished_at": "2026-12-05T15:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-05T12:00:03-08:00",
+    "finished_at": "2026-12-05T12:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-05T09:00:02-08:00",
+    "finished_at": "2026-12-05T09:00:46-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-05T06:00:05-08:00",
+    "finished_at": "2026-12-05T06:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-04T21:00:01-08:00",
+    "finished_at": "2026-12-04T21:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-04T18:00:06-08:00",
+    "finished_at": "2026-12-04T18:01:00-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 1,
+     "new_documents": 1,
+     "new_banners": 0,
+     "read": 1,
+     "read_failed": 1
+    },
+    "errors": [
+     "Carmel Valley Pool Fall Program Guide: wrong_pool: document is for a different pool"
+    ],
+    "changes": [
+     {
+      "pool": "Carmel Valley Pool",
+      "kind": "pdf_replaced",
+      "label": "Fall Program Guide",
+      "differences": null
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Carmel Valley Pool",
+      "what": "Fall Program Guide",
+      "status": "wrong_pool",
+      "attempt": 1,
+      "seconds": 16.7,
+      "input_tokens": 12206,
+      "output_tokens": 1246,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-04T15:00:03-08:00",
+    "finished_at": "2026-12-04T15:00:37-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-04T12:00:05-08:00",
+    "finished_at": "2026-12-04T12:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-04T09:00:03-08:00",
+    "finished_at": "2026-12-04T09:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-04T06:00:05-08:00",
+    "finished_at": "2026-12-04T06:00:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-03T21:00:04-08:00",
+    "finished_at": "2026-12-03T21:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-03T18:00:05-08:00",
+    "finished_at": "2026-12-03T18:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-03T15:00:04-08:00",
+    "finished_at": "2026-12-03T15:00:53-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 1,
+     "new_documents": 1,
+     "new_banners": 0,
+     "read": 1,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [
+     {
+      "pool": "Bud Kearns Memorial Pool",
+      "kind": "pdf_added",
+      "label": "Winter Wonderland & Pre-Filled Sandbag Distribution on Friday, Dec. 11!",
+      "differences": [
+       "lap swim hours",
+       "special hours",
+       "start date",
+       "closed days",
+       "closures",
+       "holiday closures"
+      ]
+     }
+    ],
+    "reads": [
+     {
+      "pool": "Bud Kearns Memorial Pool",
+      "what": "Winter Wonderland & Pre-Filled Sandbag Distribution on Friday, Dec. 11!",
+      "status": "ok",
+      "attempt": 1,
+      "seconds": 12.9,
+      "input_tokens": 11165,
+      "output_tokens": 802,
+      "problems": []
+     }
+    ]
+   },
+   {
+    "started_at": "2026-12-03T12:00:03-08:00",
+    "finished_at": "2026-12-03T12:00:36-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-03T09:00:03-08:00",
+    "finished_at": "2026-12-03T09:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-03T06:00:06-08:00",
+    "finished_at": "2026-12-03T06:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-02T21:00:02-08:00",
+    "finished_at": "2026-12-02T21:00:38-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-02T18:00:04-08:00",
+    "finished_at": "2026-12-02T18:00:38-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-02T15:00:02-08:00",
+    "finished_at": "2026-12-02T15:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-02T12:00:04-08:00",
+    "finished_at": "2026-12-02T12:00:45-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-02T09:00:06-08:00",
+    "finished_at": "2026-12-02T09:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-02T06:00:05-08:00",
+    "finished_at": "2026-12-02T06:00:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-01T21:00:05-08:00",
+    "finished_at": "2026-12-01T21:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-01T18:00:06-08:00",
+    "finished_at": "2026-12-01T18:00:42-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-01T15:00:01-08:00",
+    "finished_at": "2026-12-01T15:00:36-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-01T12:00:06-08:00",
+    "finished_at": "2026-12-01T12:00:54-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-01T09:00:03-08:00",
+    "finished_at": "2026-12-01T09:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-12-01T06:00:02-08:00",
+    "finished_at": "2026-12-01T06:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-30T21:00:04-08:00",
+    "finished_at": "2026-11-30T21:00:39-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-30T18:00:04-08:00",
+    "finished_at": "2026-11-30T18:00:43-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-30T15:00:01-08:00",
+    "finished_at": "2026-11-30T15:00:37-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-30T12:00:04-08:00",
+    "finished_at": "2026-11-30T12:00:38-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-30T09:00:02-08:00",
+    "finished_at": "2026-11-30T09:00:38-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-30T06:00:03-08:00",
+    "finished_at": "2026-11-30T06:00:40-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-29T21:00:02-08:00",
+    "finished_at": "2026-11-29T21:00:38-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-29T18:01:41-08:00",
+    "finished_at": "2026-11-29T18:39:57-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "carmel-mountain-pool: https://www.sandiego.gov/pools/carmel-mountain-pool: curl failed: curl: (28) Operation timed out after 1054372 milliseconds with 0 bytes received",
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 248866 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-29T15:15:28-08:00",
+    "finished_at": "2026-11-29T15:15:28-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-29T12:10:34-08:00",
+    "finished_at": "2026-11-29T12:10:34-08:00",
+    "ok": false,
+    "stats": {
+     "pages": 0,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "index page: https://www.sandiego.gov/pools: curl failed: curl: (6) Could not resolve host: www.sandiego.gov"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-29T09:13:23-08:00",
+    "finished_at": "2026-11-29T09:54:19-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 13,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Connection timed out after 79849 milliseconds",
+     "clairemont-pool: https://www.sandiego.gov/pools/clairemont-pool: curl failed: curl: (28) Operation timed out after 930865 milliseconds with 0 bytes received",
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 937835 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-29T06:04:19-08:00",
+    "finished_at": "2026-11-29T06:52:23-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 16,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "ned-baumer-aquatic-center: https://www.sandiego.gov/sites/default/files/2024-04/nedbaumerpoolprogram.pdf: curl failed: curl: (28) Operation timed out after 958367 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-28T21:00:01-08:00",
+    "finished_at": "2026-11-28T21:43:08-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 803831 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-28T18:00:07-08:00",
+    "finished_at": "2026-11-28T18:52:54-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "allied-gardens-pool: https://www.sandiego.gov/pools/allied-gardens-pool: curl failed: curl: (28) Operation timed out after 147543 milliseconds with 32750 out of 146063 bytes received",
+     "martin-luther-king-jr-pool: https://www.sandiego.gov/pools/martin-luther-king-jr-pool: curl failed: curl: (28) Operation timed out after 518791 milliseconds with 0 bytes received",
+     "ned-baumer-aquatic-center: https://www.sandiego.gov/sites/default/files/2024-04/nedbaumerpoolprogram.pdf: curl failed: curl: (28) Connection timed out after 1059907 milliseconds",
+     "swanson-memorial-pool: https://www.sandiego.gov/sites/default/files/2024-04/swansonpoolprogram.pdf: curl failed: curl: (28) Connection timed out after 436706 milliseconds"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-28T15:00:36-08:00",
+    "finished_at": "2026-11-28T16:25:44-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 12,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "carmel-valley-pool: https://www.sandiego.gov/pools/carmel-valley-pool: curl failed: curl: (28) Operation timed out after 413789 milliseconds with 41313 out of 143727 bytes received",
+     "colina-del-sol-pool: https://www.sandiego.gov/pools/colina-del-sol-pool: curl failed: curl: (28) Operation timed out after 1051502 milliseconds with 108433 out of 148995 bytes received",
+     "memorial-pool: https://www.sandiego.gov/pools/memorial-pool: curl failed: curl: (28) Operation timed out after 918958 milliseconds with 0 bytes received",
+     "standley-aquatic-center: https://www.sandiego.gov/pools/standley-aquatic-center: curl failed: curl: (28) Connection timed out after 1049869 milliseconds",
+     "tierrasanta-community-pool: https://www.sandiego.gov/sites/default/files/2024-04/tierrasantapoolprogram.pdf: curl failed: curl: (28) Operation timed out after 605643 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-28T12:02:19-08:00",
+    "finished_at": "2026-11-28T12:12:11-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "carmel-mountain-pool: https://www.sandiego.gov/pools/carmel-mountain-pool: curl failed: curl: (28) Connection timed out after 65071 milliseconds",
+     "clairemont-pool: https://www.sandiego.gov/sites/default/files/2024-04/clairemontpoolprogram.pdf: curl failed: curl: (28) Operation timed out after 163353 milliseconds with 0 bytes received",
+     "tierrasanta-community-pool: https://www.sandiego.gov/sites/default/files/2024-04/tierrasantapoolprogram.pdf: curl failed: curl: (28) Operation timed out after 322533 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-28T09:07:31-08:00",
+    "finished_at": "2026-11-28T09:16:41-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 15,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "bud-kearns-memorial-pool: https://www.sandiego.gov/pools/bud-kearns-memorial-pool: curl failed: curl: (28) Operation timed out after 270220 milliseconds with 0 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   },
+   {
+    "started_at": "2026-11-28T06:16:02-08:00",
+    "finished_at": "2026-11-28T07:17:04-08:00",
+    "ok": true,
+    "stats": {
+     "pages": 14,
+     "pdfs_downloaded": 0,
+     "new_documents": 0,
+     "new_banners": 0,
+     "read": 0,
+     "read_failed": 0
+    },
+    "errors": [
+     "carmel-valley-pool: https://www.sandiego.gov/pools/carmel-valley-pool: curl failed: curl: (28) Operation timed out after 928693 milliseconds with 32750 out of 143711 bytes received",
+     "standley-aquatic-center: https://www.sandiego.gov/pools/standley-aquatic-center: curl failed: curl: (28) Operation timed out after 1053581 milliseconds with 131072 out of 160816 bytes received"
+    ],
+    "changes": [],
+    "reads": []
+   }
+  ]
+ }
+}
